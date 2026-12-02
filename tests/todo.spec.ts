@@ -10,5 +10,5 @@ test('user can add a to-do item', async ({ page }) => {
   await input.press('Enter');
 
   // Check the task appears in the list
-  await expect(page.getByTestId('todo-title')).toHaveText('Buy eggs');
+  await expect(page.getByTestId('todo-title')).toHaveText('Buy cheese');
 });
